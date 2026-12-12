@@ -1,0 +1,14 @@
+
+li {
+    display : flex;
+    grid-template-rows: 350px 350px 350px 350px;
+    justify-content: space-between;
+}
+
+button{
+    height: 90px;
+    width: 350px;
+}
+#map {
+    height: 950px;
+}
