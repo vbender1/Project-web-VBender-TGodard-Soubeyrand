@@ -2,22 +2,18 @@
 <html lang="fr">
 <head>
     <meta charset="UTF-8">
+    <link rel="stylesheet" href="assets/accueil.css" >
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css">
-    <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
-    <link rel="stylesheet" href="assets/map.css" >
-    <title>Home</title>
+    <title>The detective case</title>
 </head>
 <body>
-<div id="map"></div>
-<li>
-        <button>inventaire </button>
-        <button>indice precedent</button>
-        <button>indice </button>
-        <button>reponse</button>
-        
-</li>
-
+ <ul>
+    <input type="text" name="identifiant">
+    <button>indentification</button>
+<table id="scoreboard">
+  <tr>
+    <td>Cellule 1</td>
+  </tr>
+</table>
 </body>
-<script src="assets/map.js"></script>
 </html>

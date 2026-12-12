@@ -1,0 +1,26 @@
+body {
+    display: grid;
+    grid-template-columns: 1fr 500px; 
+
+    background-image: url("background.avif");
+    background-size: cover;
+
+}
+li{
+    display :grid;
+    grid-template-rows: 300px 300px ;
+    justify-content: space-between;
+}
+input{
+    height :50px;
+    width : 300px;
+}
+button{
+    height :50px;
+    width : 300px;
+}
+
+#scoreboard{
+    display :table;
+    border-right: 1px
+}
