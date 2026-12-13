@@ -21,6 +21,22 @@ button{
 }
 
 #scoreboard{
+    background-color: aliceblue;
+    position: fixed;
+    right: 0;
+    width : 450px;
     display :table;
-    border-right: 1px
+    margin-right: 50px;
+    height: 800px;
+}
+#tuto{
+    position:fixed;
+    bottom : 0 ;
+    margin-bottom: 50px;
+    left: 0;
+    margin-left: 20px;
+}
+#Title{
+    font-size: 40px;
+    text-align: center;
 }

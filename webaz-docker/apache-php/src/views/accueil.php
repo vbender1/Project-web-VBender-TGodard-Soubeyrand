@@ -12,8 +12,11 @@
     <button>indentification</button>
 <table id="scoreboard">
   <tr>
-    <td>Cellule 1</td>
+    <td id="Title">Scoreboard</td>
+    <td ></td>
+    <a href="/map" class="btn-map">Ouvrir la carte</a>
   </tr>
 </table>
+<button id="tuto">Tutoriel</button>
 </body>
 </html>
