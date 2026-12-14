@@ -40,3 +40,15 @@ button{
     font-size: 40px;
     text-align: center;
 }
+
+
+dialog {
+  border: none;
+  border-radius: 8px;
+  padding: 20px;
+  max-width: 800px;
+}
+
+dialog::backdrop {
+  background: rgba(0, 0, 0, 0.8);
+}

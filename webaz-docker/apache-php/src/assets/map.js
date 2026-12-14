@@ -38,3 +38,14 @@ lightbox.addEventListener('click', () => lightbox.classList.remove('open'));
 document.addEventListener('keydown', e => {
   if (e.key === 'Escape') lightbox.classList.remove('open');
 });
+
+
+const popup = document.getElementById('popup-reponse');
+
+document.getElementById('reponse').addEventListener('click', function () {
+  popup.showModal();
+});
+
+document.getElementById('fermer-reponse').addEventListener('click', function () {
+  popup.close();
+});

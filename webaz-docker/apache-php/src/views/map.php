@@ -36,7 +36,12 @@
       <button id="inventaire" >inventaire</button>
     </ul id="u2">
     <button >solution</button>
-   <button >résoudre l'enigme</button>
+   <button id="reponse" >résoudre l'enigme</button>
+   <dialog id="popup-reponse">
+  <h2>Donner Reponse</h2>
+  <p>Choix:</p>
+  <button id="fermer-reponse">Fermer</button>
+</dialog>
   </ul>
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
   <script src="assets/map.js"></script>
