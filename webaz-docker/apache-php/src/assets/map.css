@@ -1,3 +1,27 @@
+.zoomable { cursor: zoom-in;}
+
+ul { pointer-events: none; }
+ul img, ul button { pointer-events: auto; }
+#u3 { z-index: 20; }
+
+#lightbox {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.85);
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+  cursor: zoom-out;
+}
+#lightbox.open { display: flex; }
+
+#lightbox img {
+  max-width: 92vw;
+  max-height: 92vh;
+  box-shadow: 0 0 30px rgba(0, 0, 0, 0.6);
+}
+
 body, html {
   margin: 0;
   padding: 0;
@@ -69,6 +93,33 @@ ul{
     grid-template-columns: 300px , 300px ,300px;
     align-content: space-around;
 }
+
+#u2{
+    position : fixed;
+    left: 300px;
+    top: 550px;
+    display :grid;
+    grid-template-columns : repeat(8,200px);
+    grid-template-rows: 300px;
+    gap: 15px;
+
+    align-items: start;
+
+    
+}
+
+#u3{
+    position : fixed;
+    left: 400px;
+    top: 25px;
+    display :grid;
+    grid-template-columns : repeat(3,200px);
+    grid-template-rows: 300px;
+    column-gap : 75px;
+    align-items: start;
+
+    
+}
 button{
     height: 190px;
     width: 200px;
@@ -85,4 +136,22 @@ button{
     z-index: 10;
     background-repeat: no-repeat;
     background-size: cover;
+}
+
+#inventaire{
+  height: 190px;
+  width: 200px;
+  margin-bottom: 35px;
+  margin-top: 20px;
+  margin-left: 10px;
+  background: none;
+  border: none;
+  padding: 0;
+  outline: none;
+  display: inline-block;
+  cursor: pointer;    
+  background-image: url(postit.webp);
+  z-index: 10;
+  background-repeat: no-repeat;
+  background-size: cover;
 }
